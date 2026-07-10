@@ -4,7 +4,7 @@ This is a small practice repository for learning the GitHub pull request workflo
 
 ## About
 
-This repo exists so you can practice cloning, branching, commiting changes, and opening
+This repo exists so you can practice cloning, branching, committing changes, and opening
 a pull request on GitHub.
 
 ## Getting Started
